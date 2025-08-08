@@ -1,0 +1,26 @@
+
+
+/Users/daisukeyoshida/projects/python_practice/test_framework/management/tester/ui.py.ui
+
+.ui -> .py
+
+'''
+#1 
+docker mysql 
+dbeaver
+
+cd /Users/daisukeyoshida/projects/python_practice/test_framework/management/tester
+python3 -m venv venv
+source venv/bin/activate
+python3 main.py 
+'''
+
+''''
+git init
+git add .
+git commit -m "initial commit"
+git remote add origin https://github.com/likelystudying/sql_test
+git branch -M main
+git pull origin main --rebase
+git push -u origin main
+'''
